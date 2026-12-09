@@ -1,0 +1,1 @@
+{"version":1,"framework":"static","runtime":"static@1","install":"pnpm install --ignore-workspace","build":"pnpm run docs:build","publish":"docs/.vitepress/dist","port":80}
